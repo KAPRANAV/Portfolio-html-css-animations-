@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+    <!-- linked css -->
+
+    <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon" />
+    <!-- linked favicon -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- font awesome cdn-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Caveat:wght@400..700&family=Pacifico&family=Playwrite+AU+NSW:wght@100..400&family=Shadows+Into+Light&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google font cdn -->
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+  <!--animate css cdn-->
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+
+
+  <body>
+    <header>
+      <nav>
+        <img src="./assets/logo.png" alt="logo" title="logo" />
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- header -->
+
+    <section id="home"  data-aos="zoom-out-down">
+      <div class="home-contents" >
+        <h1>I'm Ana <span class="steel-name">Steel</span></h1>
+        <p>
+          This is my official portfolio website to describe all details and work
+          experience in Web Development
+        </p>
+        <a target="_blank" href="./assets/[S02-E04] Kaiju No.8 [480p] [Sub].mkv"
+          >Download</a
+        >
+      </div>
+
+      <div class="home-images">
+        <img class="groupimage " id="shape" src="./assets/shape.png" alt="" />
+        <img class="groupimage" id="girl" src="./assets/girl.png" alt="" />
+      </div>
+    </section>
+    <!-- home section -->
+
+    <section id="about">
+      <h1 class="main-head animate__animated animate__rollIn">About me</h1>
+      <h4 class="sub-head">introduction</h4>
+
+      <div class="about-container">
+        <div class="about-image animate__animated animate__swing">
+        <img src="./assets/about.jpg" alt="" data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500"/>
+      </div>
+
+      <div class="about-content" data-aos="zoom-in-up">
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Amet, quia?
+          Iste perferendis aliquam dolorem impedit inventore laboriosam quod
+          voluptate, in quaerat iusto! Aut tenetur voluptatem praesentium nulla
+          temporibus. Cumque, atque?
+        </p>
+      
+      <ul>
+          <li><i class="fa-solid fa-user"></i>Ana Steel</li>
+          <li><i class="fa-solid fa-phone"></i>84759485749</li>
+          <li><i class="fa-solid fa-envelope"></i>abc@gmail.com</li>
+        </ul>
+      </div>
+    </section>
+  <!-- about section  -->
+
+
+
+    <section id="skills">
+      <h1 class="main-head animate__animated animate__rollIn">Skills</h1>
+      <h4 class="sub-head">My Skills</h4>
+
+      <div class="skill-container">
+
+        <div class="chart-container">
+            <div class="bars">
+              <h3 class="bar">HTML</h3>
+              <span class="bar-per">89%</span>
+              <div class="base-bar"></div>
+              <div class="htmlbar base-bar"></div>
+            </div>
+
+            <div class="bars">
+              <h3 class="bar">CSS</h3>
+              <span class="bar-per">80%</span>
+              <div class="base-bar"></div>
+              <div class="cssbar base-bar"></div>
+            </div>
+        </div>
+
+
+
+        <div class="skills-image animate__animated animate__swing">
+          <img src="./assets/skills.jpg" alt="" data-aos="zoom-out-down">
+        </div>
+
+      </div>
+    </section>
+    <!-- skill section -->
+
+
+
+    <section id="contact">
+      <h1 class="main-head animate__animated animate__rollIn">Contact</h1>
+      <h4 class="sub-head">My Contact</h4>
+      <div class="contact-container">
+        <div class="icon-container"><a href="https://in.linkedin.com/"><i class="fa-brands fa-linkedin"></i></a></div>
+        <div class="icon-container"><a href=""><i class="fa-brands fa-github"></i></a></div>
+        <div class="icon-container"><a href=""><i class="fa-brands fa-twitter"></i></a></div>
+        <div class="icon-container"><a href=""><i class="fa-brands fa-facebook"></i></a></div>
+        <div class="icon-container"><a href=""><i class="fa-brands fa-instagram"></i></a></div>
+        <div class="icon-container"><a href=""><i class="fa-solid fa-envelope"></i></a></div>
+      </div>
+    </section>
+    <!-- contact section -->
+
+    <footer>
+      <p>&copy; Portfolio Website - july 2025, All Rights Reserved to &reg</p>
+      <div class="icon-container">
+      <a href=""><i class="fa-solid fa-angle-up"></i></a>
+      </div>
+    </footer>
+
+  </body>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+</html>
